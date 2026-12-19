@@ -22,16 +22,16 @@ if (slides.length > 1) {
 const KIND = { info: 'お店', menu: 'メニュー', hours: '営業' };
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-const top = document.getElementById('news-top');
-if (top && window.NEWS) {
-  top.innerHTML = window.NEWS.slice(0, 3).map((n) =>
+const newsTop = document.getElementById('news-top');
+if (newsTop && window.NEWS) {
+  newsTop.innerHTML = window.NEWS.slice(0, 3).map((n) =>
     `<li><a href="news.html#${esc(n.id)}"><time>${esc(n.date)}</time><span class="t">${esc(n.title)}</span></a></li>`).join('');
 }
 
-const all = document.getElementById('news-all');
-if (all && window.NEWS) {
+const newsAll = document.getElementById('news-all');
+if (newsAll && window.NEWS) {
   const render = (f) => {
-    all.innerHTML = window.NEWS.filter((n) => f === 'all' || n.tag === f).map((n) => `
+    newsAll.innerHTML = window.NEWS.filter((n) => f === 'all' || n.tag === f).map((n) => `
       <article class="post" id="${esc(n.id)}">
         <time>${esc(n.date)}</time><span class="kind">${KIND[n.tag] || ''}</span>
         <h3>${esc(n.title)}</h3>

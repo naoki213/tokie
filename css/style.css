@@ -43,7 +43,7 @@ body{padding-bottom:calc(52px + env(safe-area-inset-bottom))}
 .sign{position:absolute;z-index:3;right:20px;top:72px;display:flex;flex-direction:row-reverse;gap:10px;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.55)}
 .sign h1{writing-mode:vertical-rl;margin:0;font-family:var(--hand);font-weight:400;font-size:64px;line-height:1;letter-spacing:.18em}
 .sign p{writing-mode:vertical-rl;margin:6px 0 0;font-size:14px;letter-spacing:.35em}
-.dish{position:absolute;z-index:3;left:20px;bottom:26px;color:#fff;font-family:var(--hand);font-size:17px;
+.dish{position:absolute;z-index:3;left:20px;bottom:calc(70px + env(safe-area-inset-bottom));color:#fff;font-family:var(--hand);font-size:17px;
   text-shadow:0 1px 8px rgba(0,0,0,.6);transition:opacity .8s}
 .dish::before{content:"";display:inline-block;width:22px;height:1px;background:#fff;vertical-align:middle;margin-right:10px}
 
@@ -147,6 +147,7 @@ footer a{color:var(--ink)}
   .bar.on-paper a{color:var(--ink);text-shadow:none}
   .bar.on-paper a[aria-current="page"]{color:var(--shu)}
   .sub-head{padding:18px 24px}
+  .sub-head small{display:none}
   .sign{right:9vw;top:90px}
   .sign h1{font-size:96px}
   .sign p{font-size:16px}
