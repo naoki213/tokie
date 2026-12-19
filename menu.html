@@ -2,109 +2,62 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>お品書き｜おばんざい居酒屋 とき江</title>
-<meta name="description" content="堺筋本町駅すぐ。お仕事帰りにふらっと一杯飲める、カウンター中心の小さなおばんざい居酒屋「とき江」。お一人様・女性の方もお気軽にどうぞ。">
+<meta name="description" content="堺筋本町駅すぐ、カウンター14席の小さなおばんざい居酒屋「とき江」。お仕事帰りにふらっと一杯どうぞ。">
+<meta name="theme-color" content="#2b2622">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Yusei+Magic&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="index.html"><span class="sub">おばんざい居酒屋</span><span class="name">とき江</span></a>
-    <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
-    <ul class="nav">
-      <li><a href="index.html">トップ</a></li>
-      <li><a href="menu.html" aria-current="page">お品書き</a></li>
-      <li><a href="news.html">お知らせ</a></li>
-      <li><a href="index.html#info">店舗情報</a></li>
-    </ul>
-  </div>
-</header>
-
+<svg width="0" height="0" style="position:absolute"><symbol id="cat" viewBox="0 0 64 64"><path fill="currentColor" d="M20 10l6 9c2-.6 4-.9 6-.9s4 .3 6 .9l6-9 2 14c3 3.5 4.5 7.6 4.5 12 0 2.6-.5 5-1.4 7.2 3.4 1.6 5.9 4.3 5.9 8.3 0 4.3-3.2 7.5-7.5 7.5H19.5C14 59 11 55.8 11 51c0-4 2.4-6.9 6-8.4-1-2.2-1.5-4.6-1.5-7.1 0-4.4 1.5-8.5 4.5-12z"/><path fill="var(--paper)" d="M26 33a2 2 0 1 0 0 .1zM38 33a2 2 0 1 0 0 .1z"/></symbol></svg>
+<header class="sub-head"><a href="index.html">とき江</a><small>おばんざい居酒屋・堺筋本町</small></header>
+<nav class="bar on-paper"><a href="index.html">トップ</a><a href="menu.html" aria-current="page">お品書き</a><a href="news.html">お知らせ</a><a href="index.html#info">お店</a></nav>
 <main>
-<div class="page-head"><img src="images/obanzai2.jpg" alt=""><div class="inner"><div class="en">MENU</div><h1>お品書き</h1></div></div>
-<section><div class="wrap">
-<nav class="menu-nav">
-<a href="#today">本日のおばんざい</a><a href="#moriawase">盛り合わせ</a><a href="#speed">スピード</a><a href="#teiban">定番おばんざい</a><a href="#agemono">揚げ物</a><a href="#shime">〆飯</a><a href="#sweets">デザート</a><a href="#drink">お飲み物</a>
-</nav>
-
-<div class="feature fade" id="today">
-  <img src="images/obanzai.jpg" alt="カウンターに並ぶ本日のおばんざい">
-  <div>
-    <h2>本日のおばんざい</h2>
-    <p>カウンターに並ぶ日替わりのおばんざい。その日の仕入れと気分で、毎日少しずつ内容が変わります。<b>一品 350円〜550円</b>ほど。今日のラインナップは店内の黒板でご確認ください。</p>
-    <div class="board">
-      <h3>たとえば、こんな品が並びます</h3>
-      <ul>
-        <li>肉じゃが</li><li>豚バラ大根</li><li>鶏のつくね</li><li>かぼちゃとさつま芋の煮物</li><li>イカと里芋の煮物</li><li>きんぴらごぼう</li><li>小松菜としめじのさっぱり和え</li><li>蒸し鶏と青菜のだし和え</li><li>鯛と鰤のカルパッチョ</li><li>鶏の南蛮漬け</li><li>煮込みチーズハンバーグ</li><li>麻婆豆腐・回鍋肉</li><li>ナムル盛り合わせ</li><li>豚汁</li>
-      </ul>
-      <p class="small">冬はおでんも始まります。チキン南蛮、角煮、エビチリなども登場します。</p>
+  <section class="block"><div class="wrap">
+    <div class="head"><h2>本日のおばんざい</h2><p>カウンターに並ぶ日替わりのおばんざい。<br>その日の仕入れと気分で、毎日すこしずつ変わります。</p></div>
+    <p style="margin:0 0 26px"><span class="stamp">一品 350円〜550円</span></p>
+    <div class="ob-list"><div><figure class="snap tilt-l"><img src="images/obanzai.jpg" alt="煮物と和え物" loading="lazy"><figcaption>煮物と和え物<span>350円〜</span></figcaption></figure><p>大根をじっくり炊いたものや、たことアボカドの和え物など。その日のおばんざいを少しずつ。</p></div><div><figure class="snap tilt-r"><img src="images/nasu.jpg" alt="ナスの揚げ浸し" loading="lazy"><figcaption>ナスの揚げ浸し<span>350円</span></figcaption></figure><p>揚げたナスをだしに浸して、薬味をたっぷり。定番の人気者です。</p></div><div><figure class="snap tilt-l"><img src="images/obanzai2.jpg" alt="肉じゃが・煮物" loading="lazy"><figcaption>肉じゃが・煮物<span>350円〜</span></figcaption></figure><p>ほっとする家庭の味。日によって豚バラ大根や筑前煮になることも。</p></div><div><figure class="snap tilt-r"><img src="images/kakuni.jpg" alt="角煮" loading="lazy"><figcaption>角煮<span>日替わり</span></figcaption></figure><p>ことこと煮込んだ豚の角煮。お酒がすすみます。</p></div><div><figure class="snap tilt-l"><img src="images/teriyaki.jpg" alt="照り焼きチキン" loading="lazy"><figcaption>照り焼きチキン<span>日替わり</span></figcaption></figure><p>甘辛いたれと半熟たまご。ごはんにも合う一皿。</p></div><div><figure class="snap tilt-r"><img src="images/chirashi.jpg" alt="ちらし寿司" loading="lazy"><figcaption>ちらし寿司<span>日替わり</span></figcaption></figure><p>季節の行事のころに。〆にもどうぞ。</p></div></div>
+    <div class="chalk">
+      <h3>こんな日もありました</h3>
+      <ul><li>鶏のつくね</li><li>豚バラ大根</li><li>かぼちゃとさつま芋の煮物</li><li>イカと里芋の煮物</li><li>きんぴらごぼう</li><li>蒸し鶏と青菜のだし和え</li><li>鯛と鰤のカルパッチョ</li><li>麻婆豆腐・回鍋肉</li><li>豚汁</li></ul>
+      <small>今日の内容は店内の黒板でどうぞ。寒い季節はおでんも始まります。</small>
     </div>
-  </div>
-</div>
+  </div></section>
 
-<div class="menu-block fade" id="moriawase"><h2>盛り合わせ</h2><p class="note">迷ったらこちら。おばんざいの盛り合わせと、日替わりの刺身盛りです。</p><div class="menu-cols"><div class="menu-item"><span class="nm">とき江のおばんざい盛り 5種</span><span class="dots"></span><span class="pr">1,650円</span></div><div class="menu-item"><span class="nm">とき江のおばんざい盛り 7種</span><span class="dots"></span><span class="pr">1,950円</span></div><div class="menu-item"><span class="nm">お刺身盛り 3種<span class="desc">日替わり</span></span><span class="dots"></span><span class="pr">1,280円</span></div><div class="menu-item"><span class="nm">お刺身盛り 5種<span class="desc">日替わり</span></span><span class="dots"></span><span class="pr">1,980円</span></div></div></div>
+  <div class="cat-rule"><svg class="cat"><use href="#cat"/></svg></div>
 
-<div class="menu-block fade" id="speed"><h2>スピード</h2><p class="note">まずはこちらで乾杯を。</p><div class="menu-cols"><div class="menu-item"><span class="nm">たこわさ</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">梅水晶</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">カツオ酒盗</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">漬けうずら</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">チャンジャ</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">えだまめ</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">冷奴 ニラダレ</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">鴨肉ロースト</span><span class="dots"></span><span class="pr">450円</span></div></div></div>
-
-<div class="menu-block fade" id="teiban"><h2>定番おばんざい</h2><div class="menu-cols"><div class="menu-item"><span class="nm">ポテトサラダ</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">ナスの揚げ浸し</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">秘密のだし巻き卵</span><span class="dots"></span><span class="pr">350円</span></div></div></div>
-
-<div class="menu-block fade" id="agemono"><h2>揚げ物</h2><div class="menu-cols"><div class="menu-item"><span class="nm">鶏の唐揚げ</span><span class="dots"></span><span class="pr">400円</span></div><div class="menu-item"><span class="nm">大人のポテトフライ<span class="desc">トリュフバター醤油</span></span><span class="dots"></span><span class="pr">500円</span></div><div class="menu-item"><span class="nm">とき江の春巻き</span><span class="dots"></span><span class="pr">750円</span></div><div class="menu-item"><span class="nm">太っちょ海老フライ</span><span class="dots"></span><span class="pr">750円</span></div><div class="menu-item"><span class="nm">新生姜のフライ</span><span class="dots"></span><span class="pr">750円</span></div></div></div>
-
-<div class="menu-block fade" id="shime"><h2>〆飯</h2><div class="menu-cols"><div class="menu-item"><span class="nm">わさび飯</span><span class="dots"></span><span class="pr">350円</span></div><div class="menu-item"><span class="nm">本日のおにぎり</span><span class="dots"></span><span class="pr">350円</span></div></div></div>
-
-<div class="feature fade" id="sweets">
-  <img src="images/tart.jpg" alt="手作りのフルーツタルト">
-  <div>
-    <h2>気まぐれデザート</h2>
-    <p>ときどき、手作りのデザートをご用意しています。季節のフルーツタルトやプリン、パンナコッタなど。テイクアウトもできます。</p>
-    <p class="note" style="color:var(--sumi-soft);font-size:.88rem">ある日とない日があります。Instagramでお知らせしています。</p>
-  </div>
-</div>
-
-<div class="menu-block fade" id="drink" style="margin-bottom:2rem">
-  <h2>お飲み物</h2>
-</div>
-
-<div class="menu-block fade" id="beer"><h2>ビール</h2><div class="menu-cols"><div class="menu-item"><span class="nm">キリン 生ビール（中）</span><span class="dots"></span><span class="pr">550円</span></div><div class="menu-item"><span class="nm">アサヒ 瓶ビール</span><span class="dots"></span><span class="pr">780円</span></div></div></div>
-
-<div class="menu-block fade" id="highball"><h2>ハイボール</h2><div class="menu-cols"><div class="menu-item"><span class="nm">角</span><span class="dots"></span><span class="pr">550円</span></div><div class="menu-item"><span class="nm">デュワーズ</span><span class="dots"></span><span class="pr">550円</span></div><div class="menu-item"><span class="nm">フォアローゼズ</span><span class="dots"></span><span class="pr">770円</span></div><div class="menu-item"><span class="nm">ハーパー</span><span class="dots"></span><span class="pr">770円</span></div><div class="menu-item"><span class="nm">知多</span><span class="dots"></span><span class="pr">990円</span></div><div class="menu-item"><span class="nm">山崎</span><span class="dots"></span><span class="pr">1,100円</span></div><div class="menu-item"><span class="nm">白州</span><span class="dots"></span><span class="pr">1,100円</span></div><div class="menu-item"><span class="nm">竹鶴</span><span class="dots"></span><span class="pr">1,100円</span></div><div class="menu-item"><span class="nm">響</span><span class="dots"></span><span class="pr">1,700円</span></div></div></div>
-
-<div class="menu-block fade" id="sour"><h2>サワー・果実酒・ジン</h2><div class="menu-cols"><div class="menu-item"><span class="nm">レモンサワー</span><span class="dots"></span><span class="pr">700円</span></div><div class="menu-item"><span class="nm">濃いレモンサワー</span><span class="dots"></span><span class="pr">700円</span></div><div class="menu-item"><span class="nm">柚蜂蜜サワー</span><span class="dots"></span><span class="pr">700円</span></div><div class="menu-item"><span class="nm">ラ・フランスサワー</span><span class="dots"></span><span class="pr">700円</span></div><div class="menu-item"><span class="nm">トマトサワー</span><span class="dots"></span><span class="pr">700円</span></div><div class="menu-item"><span class="nm">あらごし梅酒</span><span class="dots"></span><span class="pr">700円</span></div><div class="menu-item"><span class="nm">さんざし酒</span><span class="dots"></span><span class="pr">700円</span></div><div class="menu-item"><span class="nm">翠 ジン</span><span class="dots"></span><span class="pr">660円</span></div><div class="menu-item"><span class="nm">季の美 ジン</span><span class="dots"></span><span class="pr">770円</span></div><div class="menu-item"><span class="nm">六 ジン</span><span class="dots"></span><span class="pr">770円</span></div></div></div>
-
-<div class="menu-block fade" id="sake"><h2>日本酒</h2><p class="note">冷酒・グラスのみ</p><div class="menu-cols"><div class="menu-item"><span class="nm">那 超辛口 純米酒<span class="desc">キレのある辛口。後味スッキリ</span></span><span class="dots"></span><span class="pr">600円</span></div><div class="menu-item"><span class="nm">香住鶴 きもと 純米<span class="desc">しっかりとした旨みとコク</span></span><span class="dots"></span><span class="pr">600円</span></div><div class="menu-item"><span class="nm">雨後の月 純米吟醸<span class="desc">やわらかく華やかな香り。上品な飲み口</span></span><span class="dots"></span><span class="pr">600円</span></div><div class="menu-item"><span class="nm">田中六五 糸島産山田錦 純米<span class="desc">フレッシュで優しく、さらりと飲める究極の食中酒</span></span><span class="dots"></span><span class="pr">700円</span></div><div class="menu-item"><span class="nm">松の司 純米吟醸 楽<span class="desc">透明感のある旨み。バランスの良い一本</span></span><span class="dots"></span><span class="pr">700円</span></div></div></div>
-
-<div class="menu-block fade" id="shochu"><h2>焼酎</h2><div class="menu-cols"><div class="menu-item"><span class="nm">だいやめ（芋）</span><span class="dots"></span><span class="pr">600円</span></div><div class="menu-item"><span class="nm">蔵の師魂 かめ壺貯蔵（芋）</span><span class="dots"></span><span class="pr">600円</span></div><div class="menu-item"><span class="nm">麦笛（麦）</span><span class="dots"></span><span class="pr">600円</span></div><div class="menu-item"><span class="nm">一九道（米）</span><span class="dots"></span><span class="pr">600円</span></div></div></div>
-
-<div class="menu-block fade" id="soft"><h2>ソフトドリンク</h2><p class="note">各450円</p><div class="menu-cols"><div class="menu-item"><span class="nm">烏龍茶</span><span class="dots"></span><span class="pr">450円</span></div><div class="menu-item"><span class="nm">緑茶</span><span class="dots"></span><span class="pr">450円</span></div><div class="menu-item"><span class="nm">コーラ</span><span class="dots"></span><span class="pr">450円</span></div><div class="menu-item"><span class="nm">ジンジャーエール</span><span class="dots"></span><span class="pr">450円</span></div><div class="menu-item"><span class="nm">カルピス</span><span class="dots"></span><span class="pr">450円</span></div><div class="menu-item"><span class="nm">梅ジュース</span><span class="dots"></span><span class="pr">450円</span></div></div></div>
-
-<div class="menu-foot">
-  <p>※ 料理・日本酒・焼酎・ソフトドリンクの価格は税抜です。ビール・ハイボール・サワー・果実酒・ジン、盛り合わせは税込表記です。<br>
-  ※ お一人様につきチャージ 550円をいただいております。<br>
-  ※ 仕入れ状況により、内容・価格が変わる場合や売り切れの場合がございます。</p>
-</div>
-</div></section>
+  <section class="block price" id="list"><div class="wrap">
+    <div class="head"><h2>お品書き</h2><p>定番の料理とお飲みもの</p></div>
+    <nav class="jump"><a href="#food">お料理</a><a href="#drink">お飲みもの</a></nav>
+    <div class="cols" id="food">
+      <div><h3>盛り合わせ</h3><ul><li><span>おばんざい盛り 5種</span><i></i><b>1,650円</b></li><li><span>おばんざい盛り 7種</span><i></i><b>1,950円</b></li><li><span>お刺身盛り 3種<em>日替わり</em></span><i></i><b>1,280円</b></li><li><span>お刺身盛り 5種<em>日替わり</em></span><i></i><b>1,980円</b></li></ul></div>
+      <div><h3>すぐ出るもの</h3><ul><li><span>たこわさ</span><i></i><b>350円</b></li><li><span>梅水晶</span><i></i><b>350円</b></li><li><span>カツオ酒盗</span><i></i><b>350円</b></li><li><span>漬けうずら</span><i></i><b>350円</b></li><li><span>チャンジャ</span><i></i><b>350円</b></li><li><span>えだまめ</span><i></i><b>350円</b></li><li><span>冷奴 ニラダレ</span><i></i><b>350円</b></li><li><span>鴨肉ロースト</span><i></i><b>450円</b></li></ul></div>
+      <div><h3>定番おばんざい</h3><ul><li><span>ポテトサラダ</span><i></i><b>350円</b></li><li><span>ナスの揚げ浸し</span><i></i><b>350円</b></li><li><span>秘密のだし巻き卵</span><i></i><b>350円</b></li></ul></div>
+      <div><h3>揚げもの</h3><ul><li><span>鶏の唐揚げ</span><i></i><b>400円</b></li><li><span>大人のポテトフライ<em>トリュフバター醤油</em></span><i></i><b>500円</b></li><li><span>とき江の春巻き</span><i></i><b>750円</b></li><li><span>太っちょ海老フライ</span><i></i><b>750円</b></li><li><span>新生姜のフライ</span><i></i><b>750円</b></li></ul></div>
+      <div><h3>〆</h3><ul><li><span>わさび飯</span><i></i><b>350円</b></li><li><span>本日のおにぎり</span><i></i><b>350円</b></li></ul></div>
+    </div>
+    <div class="cols" id="drink" style="margin-top:20px">
+      <div><h3>ビール</h3><ul><li><span>キリン 生ビール（中）</span><i></i><b>550円</b></li><li><span>アサヒ 瓶ビール</span><i></i><b>780円</b></li></ul></div>
+      <div><h3>ハイボール</h3><ul><li><span>角</span><i></i><b>550円</b></li><li><span>デュワーズ</span><i></i><b>550円</b></li><li><span>フォアローゼズ</span><i></i><b>770円</b></li><li><span>ハーパー</span><i></i><b>770円</b></li><li><span>知多</span><i></i><b>990円</b></li><li><span>山崎</span><i></i><b>1,100円</b></li><li><span>白州</span><i></i><b>1,100円</b></li><li><span>竹鶴</span><i></i><b>1,100円</b></li><li><span>響</span><i></i><b>1,700円</b></li></ul></div>
+      <div><h3>日本酒 <small>冷酒・グラス</small></h3><ul><li><span>那 超辛口 純米酒<em>キレのある辛口</em></span><i></i><b>600円</b></li><li><span>香住鶴 きもと 純米<em>しっかりした旨みとコク</em></span><i></i><b>600円</b></li><li><span>雨後の月 純米吟醸<em>やわらかく華やかな香り</em></span><i></i><b>600円</b></li><li><span>田中六五 純米<em>さらりと飲める食中酒</em></span><i></i><b>700円</b></li><li><span>松の司 純米吟醸 楽<em>透明感のある旨み</em></span><i></i><b>700円</b></li></ul></div>
+      <div><h3>焼酎</h3><ul><li><span>だいやめ（芋）</span><i></i><b>600円</b></li><li><span>蔵の師魂 かめ壺貯蔵（芋）</span><i></i><b>600円</b></li><li><span>麦笛（麦）</span><i></i><b>600円</b></li><li><span>一九道（米）</span><i></i><b>600円</b></li></ul></div>
+      <div><h3>サワー・果実酒・ジン</h3><ul><li><span>レモン／濃いレモン</span><i></i><b>各700円</b></li><li><span>柚蜂蜜／ラ・フランス／トマト</span><i></i><b>各700円</b></li><li><span>あらごし梅酒／さんざし酒</span><i></i><b>各700円</b></li><li><span>翠</span><i></i><b>660円</b></li><li><span>季の美／六</span><i></i><b>各770円</b></li></ul></div>
+      <div><h3>ソフトドリンク</h3><ul><li><span>烏龍茶・緑茶・コーラ</span><i></i><b>各450円</b></li><li><span>ジンジャーエール・カルピス・梅ジュース</span><i></i><b>各450円</b></li></ul></div>
+    </div>
+    <p class="small-note">※ お料理・日本酒・焼酎・ソフトドリンクは税抜、ビール・ハイボール・サワー・果実酒・ジン・盛り合わせは税込の価格です。<br>※ チャージ 550円をいただいています。<br>※ 仕入れにより内容や価格が変わること、売り切れのことがあります。</p>
+  </div></section>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <p style="margin:0;font-size:.8rem;letter-spacing:.2em">おばんざい居酒屋</p>
-      <p class="name">とき江</p>
-      <p style="margin:0">大阪市中央区安土町1-5-9 ゼニヤベストビル 1-B<br>TEL 06-6282-7422</p>
-    </div>
-    <div>
-      <p style="margin:0">月〜金 17:00〜22:00（料理L.O. 21:00）<br>定休日：土・日・祝</p>
-      <a class="sns" href="https://www.instagram.com/tokie_sakaisujihommachi/" target="_blank" rel="noopener">Instagram @tokie_sakaisujihommachi</a>
-    </div>
-    <p class="copy">&copy; おばんざい居酒屋 とき江</p>
-  </div>
+<div class="cat-rule"><svg class="cat"><use href="#cat"/></svg></div>
+<footer>
+  <div style="font-size:13px">おばんざい居酒屋</div>
+  <div class="nm">とき江</div>
+  大阪市中央区安土町1-5-9 ゼニヤベストビル 1-B<br>
+  月〜金 17:00〜22:00（料理L.O. 21:00）／土日祝 休み<br>
+  <a href="tel:0662827422">06-6282-7422</a> ・ <a href="https://www.instagram.com/tokie_sakaisujihommachi/" target="_blank" rel="noopener">Instagram</a>
 </footer>
-
 <script src="data/news.js"></script>
 <script src="js/main.js"></script>
 </body>

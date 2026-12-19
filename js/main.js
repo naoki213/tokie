@@ -1,54 +1,48 @@
-// ナビ開閉
-const toggle = document.querySelector('.nav-toggle');
-const nav = document.querySelector('.nav');
-if (toggle && nav) {
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
-    toggle.setAttribute('aria-expanded', open);
-  });
+// トップの写真切替（5.5秒ごとにふわっと）
+const slides = document.querySelectorAll('.slides img');
+const dish = document.querySelector('.dish');
+if (slides.length > 1) {
+  let i = 0;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // 次の写真を先に読み込んでおく
+  slides.forEach((im) => im.removeAttribute('loading'));
+  setInterval(() => {
+    if (document.hidden) return;
+    slides[i].classList.remove('on');
+    i = (i + 1) % slides.length;
+    slides[i].classList.add('on');
+    if (dish) {
+      dish.style.opacity = 0;
+      setTimeout(() => { dish.textContent = slides[i].dataset.name; dish.style.opacity = 1; }, reduce ? 0 : 700);
+    }
+  }, 5500);
 }
 
-// ふわっと表示
-const io = new IntersectionObserver((entries) => {
-  entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('show'); io.unobserve(e.target); } });
-}, { threshold: 0.12 });
-document.querySelectorAll('.fade').forEach((el) => io.observe(el));
-
-// お知らせ表示（data/news.js の NEWS を使う）
-const TAGS = { info: 'お知らせ', menu: 'メニュー', hours: '営業' };
-const tagClass = (t) => (t === 'info' ? 'info' : t === 'menu' ? 'menu' : '');
+// お知らせ
+const KIND = { info: 'お店', menu: 'メニュー', hours: '営業' };
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-// トップ：最新3件
-const topList = document.getElementById('news-top');
-if (topList && window.NEWS) {
-  topList.innerHTML = window.NEWS.slice(0, 3).map((n) => `
-    <li><a href="news.html#${esc(n.id)}">
-      <span class="news-date">${esc(n.date)}</span>
-      <span><span class="tag ${tagClass(n.tag)}">${TAGS[n.tag] || ''}</span></span>
-      <span>${esc(n.title)}</span>
-    </a></li>`).join('');
+const top = document.getElementById('news-top');
+if (top && window.NEWS) {
+  top.innerHTML = window.NEWS.slice(0, 3).map((n) =>
+    `<li><a href="news.html#${esc(n.id)}"><time>${esc(n.date)}</time><span class="t">${esc(n.title)}</span></a></li>`).join('');
 }
 
-// お知らせページ：一覧＋絞り込み
-const postList = document.getElementById('news-all');
-if (postList && window.NEWS) {
-  const render = (filter) => {
-    const items = window.NEWS.filter((n) => filter === 'all' || n.tag === filter);
-    postList.innerHTML = items.map((n) => `
-      <article class="post ${n.image ? '' : 'noimg'}" id="${esc(n.id)}">
-        ${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy">` : ''}
-        <div>
-          <div class="meta"><span class="news-date">${esc(n.date)}</span><span class="tag ${tagClass(n.tag)}">${TAGS[n.tag] || ''}</span></div>
-          <h2>${esc(n.title)}</h2>
-          <p>${esc(n.body)}</p>
-        </div>
-      </article>`).join('') || '<p style="text-align:center">該当するお知らせはありません。</p>';
+const all = document.getElementById('news-all');
+if (all && window.NEWS) {
+  const render = (f) => {
+    all.innerHTML = window.NEWS.filter((n) => f === 'all' || n.tag === f).map((n) => `
+      <article class="post" id="${esc(n.id)}">
+        <time>${esc(n.date)}</time><span class="kind">${KIND[n.tag] || ''}</span>
+        <h3>${esc(n.title)}</h3>
+        <p>${esc(n.body)}</p>
+        ${n.image ? `<figure class="snap"><img src="${esc(n.image)}" alt="" loading="lazy"></figure>` : ''}
+      </article>`).join('') || '<p>まだありません。</p>';
   };
   document.querySelectorAll('.filter button').forEach((b) => b.addEventListener('click', () => {
     document.querySelectorAll('.filter button').forEach((x) => x.setAttribute('aria-pressed', x === b));
     render(b.dataset.filter);
   }));
   render('all');
-  if (location.hash) setTimeout(() => document.querySelector(location.hash)?.scrollIntoView(), 50);
+  if (location.hash) setTimeout(() => document.querySelector(location.hash)?.scrollIntoView(), 60);
 }

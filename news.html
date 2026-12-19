@@ -2,61 +2,40 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>お知らせ｜おばんざい居酒屋 とき江</title>
-<meta name="description" content="堺筋本町駅すぐ。お仕事帰りにふらっと一杯飲める、カウンター中心の小さなおばんざい居酒屋「とき江」。お一人様・女性の方もお気軽にどうぞ。">
+<meta name="description" content="堺筋本町駅すぐ、カウンター14席の小さなおばんざい居酒屋「とき江」。お仕事帰りにふらっと一杯どうぞ。">
+<meta name="theme-color" content="#2b2622">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Yusei+Magic&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="index.html"><span class="sub">おばんざい居酒屋</span><span class="name">とき江</span></a>
-    <button class="nav-toggle" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
-    <ul class="nav">
-      <li><a href="index.html">トップ</a></li>
-      <li><a href="menu.html">お品書き</a></li>
-      <li><a href="news.html" aria-current="page">お知らせ</a></li>
-      <li><a href="index.html#info">店舗情報</a></li>
-    </ul>
-  </div>
-</header>
-
+<svg width="0" height="0" style="position:absolute"><symbol id="cat" viewBox="0 0 64 64"><path fill="currentColor" d="M20 10l6 9c2-.6 4-.9 6-.9s4 .3 6 .9l6-9 2 14c3 3.5 4.5 7.6 4.5 12 0 2.6-.5 5-1.4 7.2 3.4 1.6 5.9 4.3 5.9 8.3 0 4.3-3.2 7.5-7.5 7.5H19.5C14 59 11 55.8 11 51c0-4 2.4-6.9 6-8.4-1-2.2-1.5-4.6-1.5-7.1 0-4.4 1.5-8.5 4.5-12z"/><path fill="var(--paper)" d="M26 33a2 2 0 1 0 0 .1zM38 33a2 2 0 1 0 0 .1z"/></symbol></svg>
+<header class="sub-head"><a href="index.html">とき江</a><small>おばんざい居酒屋・堺筋本町</small></header>
+<nav class="bar on-paper"><a href="index.html">トップ</a><a href="menu.html">お品書き</a><a href="news.html" aria-current="page">お知らせ</a><a href="index.html#info">お店</a></nav>
 <main>
-<div class="page-head"><img src="images/counter.jpg" alt=""><div class="inner"><div class="en">NEWS</div><h1>お知らせ</h1></div></div>
-<section><div class="wrap news-page">
-<div class="filter">
-<button data-filter="all" aria-pressed="true">すべて</button>
-<button data-filter="info" aria-pressed="false">お知らせ</button>
-<button data-filter="menu" aria-pressed="false">メニュー</button>
-<button data-filter="hours" aria-pressed="false">営業</button>
-</div>
-<div id="news-all"></div>
-<div class="ig-cta fade">
-<p style="margin:0 0 1rem">本日のおばんざいや臨時のお休みは、Instagramで随時お知らせしています。</p>
-<a class="btn" href="https://www.instagram.com/tokie_sakaisujihommachi/" target="_blank" rel="noopener">Instagram をみる</a>
-</div>
-</div></section>
+  <section class="block"><div class="wrap">
+    <div class="head"><h2>お知らせ</h2><p>お休みや新しいメニューのこと。<br>その日のおばんざいは Instagram で。</p></div>
+    <div class="filter">
+      <button data-filter="all" aria-pressed="true">すべて</button>
+      <button data-filter="info" aria-pressed="false">お店</button>
+      <button data-filter="menu" aria-pressed="false">メニュー</button>
+      <button data-filter="hours" aria-pressed="false">営業</button>
+    </div>
+    <div id="news-all"></div>
+    <a class="more" href="https://www.instagram.com/tokie_sakaisujihommachi/" target="_blank" rel="noopener">Instagram を見る</a>
+  </div></section>
 </main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <div>
-      <p style="margin:0;font-size:.8rem;letter-spacing:.2em">おばんざい居酒屋</p>
-      <p class="name">とき江</p>
-      <p style="margin:0">大阪市中央区安土町1-5-9 ゼニヤベストビル 1-B<br>TEL 06-6282-7422</p>
-    </div>
-    <div>
-      <p style="margin:0">月〜金 17:00〜22:00（料理L.O. 21:00）<br>定休日：土・日・祝</p>
-      <a class="sns" href="https://www.instagram.com/tokie_sakaisujihommachi/" target="_blank" rel="noopener">Instagram @tokie_sakaisujihommachi</a>
-    </div>
-    <p class="copy">&copy; おばんざい居酒屋 とき江</p>
-  </div>
+<div class="cat-rule"><svg class="cat"><use href="#cat"/></svg></div>
+<footer>
+  <div style="font-size:13px">おばんざい居酒屋</div>
+  <div class="nm">とき江</div>
+  大阪市中央区安土町1-5-9 ゼニヤベストビル 1-B<br>
+  月〜金 17:00〜22:00（料理L.O. 21:00）／土日祝 休み<br>
+  <a href="tel:0662827422">06-6282-7422</a> ・ <a href="https://www.instagram.com/tokie_sakaisujihommachi/" target="_blank" rel="noopener">Instagram</a>
 </footer>
-
 <script src="data/news.js"></script>
 <script src="js/main.js"></script>
 </body>
